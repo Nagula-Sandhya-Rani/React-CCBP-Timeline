@@ -1,0 +1,71 @@
+.project-card {
+  width: 80%;
+  padding: 10px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.project-image {
+  width: 80%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.project-content {
+  padding-top: 10px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-title {
+  margin: 0;
+  color: #171f46;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.project-description {
+  margin: 12px 0;
+  color: #52606d;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.visit-link {
+  color: #0967d2;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Extra Small */
+@media screen and (max-width: 575px) {
+  .project-card {
+    padding: 8px;
+  }
+
+  .project-image {
+    height: 150px;
+  }
+
+  .project-header {
+    flex-direction: column;
+  }
+
+  .project-title {
+    font-size: 17px;
+  }
+
+  .project-description {
+    font-size: 12px;
+  }
+
+  .visit-link {
+    font-size: 12px;
+  }
+}
